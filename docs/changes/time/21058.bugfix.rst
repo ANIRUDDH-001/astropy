@@ -1,0 +1,2 @@
+Converting a UTC ``Time`` to ``decimalyear`` and back no longer gives a time
+that is up to a second late in years that contain a leap second.
